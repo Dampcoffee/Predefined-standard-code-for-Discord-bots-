@@ -76,6 +76,18 @@ When the program starts, it should print that it logged in. In a channel the bot
 
 If it stays offline, check that the token is correct and that the program is still running. If it is online but does not respond, check **Message Content Intent**, the channel permissions, and that you started only one bot process.
 
+## Hosting your bot 24/7
+
+These services can run a bot as a continuously running worker or virtual server. Approximate entry prices are in USD, before taxes; confirm current rates, resource sizes, and billing rules on each provider's pricing page before signing up.
+
+| Service | Suitable option | Approximate starting price |
+| --- | --- | --- |
+| [Railway](https://railway.com/pricing) | Hobby plan for a persistent service | About **$5/month minimum**, with usage beyond the included amount billed separately |
+| [Render](https://render.com/pricing) | Paid Background Worker | About **$7/month** for a small worker |
+| [DigitalOcean](https://www.digitalocean.com/pricing/droplets) | Basic Droplet (a virtual server you manage) | From about **$4/month**; larger Droplets cost more |
+
+Free plans and trials may sleep, have usage limits, or not support always-on workers, so check the details if your bot must stay online continuously. On a virtual server such as a Droplet, install Node.js or Python and configure a process manager or service so the bot restarts if it stops. Add your `TOKEN` through the host's environment-variable or secret settings rather than committing `.env` to your repository.
+
 ## Next steps
 
 See the [Node.js starter](../nodejs/index.js) or [Python starter](../python/bot.py) to customize the examples. For production bots, store tokens in your hosting provider's secret manager and grant only the permissions your features need.
