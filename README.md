@@ -62,7 +62,7 @@ This project is public – use the code freely!
 
 ---
 
-**Happy bot coding!** 🎉 **:)**
+**Happy bot coding!** **:)**
 
 ---
 
