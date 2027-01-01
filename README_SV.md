@@ -72,3 +72,5 @@ Det här projektet är offentligt – använd koden fritt!
 - 🇳🇴 [Norsk](README_NO.md)
 - 🇸🇪 [Svenska](README_SV.md) (this file)
 - 🇫🇮 [Suomi](README_FI.md)
+
+<sub>Obs! Den engelska versionen kan ibland ligga före versionerna på andra språk.</sub>

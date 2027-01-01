@@ -53,3 +53,5 @@ Questo progetto è pubblico – usa il codice liberamente!
 ---
 
 **Buona programmazione di bot!** 🎉
+
+<sub>Nota: La versione inglese può essere talvolta più aggiornata rispetto alle versioni nelle altre lingue.</sub>

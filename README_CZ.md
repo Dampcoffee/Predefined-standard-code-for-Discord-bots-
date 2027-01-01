@@ -53,3 +53,5 @@ Tento projekt je veřejný – používejte kód volně!
 ---
 
 **Hodně štěstí při programování botů!** 🎉
+
+<sub>Poznámka: Anglická verze může být někdy napřed oproti verzím v ostatních jazycích.</sub>

@@ -66,3 +66,5 @@ Este proyecto es público – ¡usa el código libremente!
 - 🇮🇹 [Italiano](README_IT.md)
 - 🇪🇸 [Español](README_ES.md) (this file)
 - 🇵🇹 [Português](README_PT.md)
+
+<sub>Nota: La versión en inglés puede estar a veces más actualizada que las versiones en otros idiomas.</sub>

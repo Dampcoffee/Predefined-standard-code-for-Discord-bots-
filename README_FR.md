@@ -53,3 +53,5 @@ Ce projet est public – utilisez le code librement !
 ---
 
 **Bon codage de bots !** 🎉
+
+<sub>Remarque : la version anglaise peut parfois être en avance sur les versions dans les autres langues.</sub>

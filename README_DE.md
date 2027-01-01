@@ -50,3 +50,5 @@ Dieses Projekt ist öffentlich – nutze den Code frei!
 ---
 
 **Viel Erfolg beim Bot-Programmieren!** 🎉
+
+<sub>Hinweis: Die englische Version kann den Versionen in anderen Sprachen manchmal voraus sein.</sub>
