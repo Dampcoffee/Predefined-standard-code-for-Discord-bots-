@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="title description">
+  <title id="title">Starter bot invite settings</title>
+  <desc id="description">Select the bot scope, optionally select applications.commands, and grant View Channels, Send Messages, and Read Message History.</desc>
+  <defs>
+    <style>
+      .panel { fill: #f5f7ff; stroke: #7289da; stroke-width: 2; }
+      .heading { font: 700 19px system-ui, sans-serif; fill: #23272a; }
+      .text { font: 16px system-ui, sans-serif; fill: #36393f; }
+      .muted { font: 14px system-ui, sans-serif; fill: #686d73; }
+      .check { fill: #fff; stroke: #5865f2; stroke-width: 2; }
+      .tick { fill: none; stroke: #5865f2; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <rect width="900" height="300" rx="18" fill="#fff"/>
+  <g transform="translate(35 35)">
+    <rect class="panel" width="365" height="230" rx="16"/>
+    <text class="heading" x="24" y="42">OAuth scopes</text>
+    <rect class="check" x="25" y="68" width="22" height="22" rx="5"/>
+    <path class="tick" d="m30 79 5 5 9-11"/>
+    <text class="text" x="62" y="86">bot</text>
+    <text class="muted" x="62" y="108">Required to add the bot user</text>
+    <rect class="check" x="25" y="132" width="22" height="22" rx="5"/>
+    <path class="tick" d="m30 143 5 5 9-11"/>
+    <text class="text" x="62" y="150">applications.commands</text>
+    <text class="muted" x="62" y="173">Use when adding slash commands</text>
+  </g>
+  <g transform="translate(435 35)">
+    <rect class="panel" width="430" height="230" rx="16"/>
+    <text class="heading" x="24" y="42">Minimum channel permissions</text>
+    <rect class="check" x="25" y="68" width="22" height="22" rx="5"/>
+    <path class="tick" d="m30 79 5 5 9-11"/>
+    <text class="text" x="62" y="86">View Channels</text>
+    <rect class="check" x="25" y="112" width="22" height="22" rx="5"/>
+    <path class="tick" d="m30 123 5 5 9-11"/>
+    <text class="text" x="62" y="130">Send Messages</text>
+    <rect class="check" x="25" y="156" width="22" height="22" rx="5"/>
+    <path class="tick" d="m30 167 5 5 9-11"/>
+    <text class="text" x="62" y="174">Read Message History</text>
+    <text class="muted" x="24" y="210">Grant other permissions only when features require them.</text>
+  </g>
+</svg>
