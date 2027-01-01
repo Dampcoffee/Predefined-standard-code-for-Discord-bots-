@@ -80,3 +80,5 @@ This project is public – use the code freely!
 - 🇯🇵 [日本語](README_JA.md)
 - 🇨🇳 [中文](README_ZH.md)
 - 🇮🇳 [हिन्दी](README_HI.md)
+
+ᴺᴼᵀᴱ⠃ ᵀʰᵉ ᴱⁿᵍˡⁱˢʰ ʳᵉᵖᵒˢⁱᵗᵒʳʸ ᵐᵃʸ ᵇᵉ ᵐᵒʳᵉ ᵈᵉᵛᵉˡᵒᵖᵉᵈ ᵗʰᵃⁿ ᵗʰᵉ ᵒᵗʰᵉʳ ˡᵃⁿᵍᵘᵃᵍᵉˢ
