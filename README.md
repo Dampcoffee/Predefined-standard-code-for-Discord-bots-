@@ -13,6 +13,8 @@ Here you'll find:
 
 ## 🚀 Quick Start
 
+New to Discord bots? Follow the illustrated [Create a Discord bot guide](docs/create-a-discord-bot.md).
+
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/Dampcoffee/Predefined-standard-code-for-Discord-bots-.git
@@ -38,9 +40,9 @@ Here you'll find:
 ├── README_JA.md           (日本語)
 ├── README_ZH.md           (中文)
 ├── README_HI.md           (हिन्दी)
-├── code-snippets/         (Individual code pieces)
-├── examples/              (Complete examples)
-└── docs/                  (Documentation)
+├── nodejs/                (discord.js starter bot)
+├── python/                (discord.py starter bot)
+└── docs/                  (Guides and illustrations)
 ```
 
 ## 💡 How to use this repository
