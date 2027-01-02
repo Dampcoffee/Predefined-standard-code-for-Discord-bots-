@@ -50,3 +50,20 @@ Dieses Projekt ist öffentlich – nutze den Code frei!
 ---
 
 **Viel Erfolg beim Bot-Programmieren!** **:)**
+
+---
+
+**Languages / Sprachen / Langues / Lingue:**
+- 🇬🇧 [English](README.md)
+- 🇩🇪 [Deutsch](README_DE.md) (this file)
+- 🇨🇿 [Čeština](README_CZ.md)
+- 🇫🇷 [Français](README_FR.md)
+- 🇮🇹 [Italiano](README_IT.md)
+- 🇪🇸 [Español](README_ES.md)
+- 🇵🇹 [Português](README_PT.md)
+- 🇳🇴 [Norsk](README_NO.md)
+- 🇸🇪 [Svenska](README_SV.md)
+- 🇫🇮 [Suomi](README_FI.md)
+- 🇯🇵 [日本語](README_JA.md)
+- 🇨🇳 [中文](README_ZH.md)
+- 🇮🇳 [हिन्दी](README_HI.md)
