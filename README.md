@@ -82,3 +82,6 @@ This project is public – use the code freely!
 - 🇮🇳 [हिन्दी](README_HI.md)
 
 ᴺᴼᵀᴱ⠃ ᵀʰᵉ ᴱⁿᵍˡⁱˢʰ ʳᵉᵖᵒˢⁱᵗᵒʳʸ ᵐᵃʸ ᵇᵉ ᵐᵒʳᵉ ᵈᵉᵛᵉˡᵒᵖᵉᵈ ᵗʰᵃⁿ ᵗʰᵉ ᵒᵗʰᵉʳ ˡᵃⁿᵍᵘᵃᵍᵉˢ
+
+
+our Discord Server: https://discord.gg/et5wQMR5CT
