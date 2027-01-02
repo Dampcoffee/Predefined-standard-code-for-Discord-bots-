@@ -2,7 +2,7 @@
 
 Welcome! 👋 This repository contains predefined standard code and snippets for Discord bot development.
 
-## 📖 Overview
+## Overview
 
 Here you'll find:
 - ✅ Bot base structures
@@ -11,7 +11,7 @@ Here you'll find:
 - ✅ Best practices
 - ✅ Useful snippets
 
-## 🚀 Quick Start
+## Quick Start
 
 New to Discord bots? Follow the illustrated [Create a Discord bot guide](docs/create-a-discord-bot.md).
 
@@ -24,7 +24,7 @@ New to Discord bots? Follow the illustrated [Create a Discord bot guide](docs/cr
 
 3. **Questions?** Use [Discussions](../../discussions)
 
-## 📁 Structure
+## Structure
 
 ```
 ├── README.md              (English)
@@ -45,18 +45,18 @@ New to Discord bots? Follow the illustrated [Create a Discord bot guide](docs/cr
 └── docs/                  (Guides and illustrations)
 ```
 
-## 💡 How to use this repository
+## How to use this repository
 
 - **View code snippets** → Browse the files
 - **Copy code** → Use for your own bots
 - **Ask questions** → Use [Discussions](../../discussions)
 - **Improve** → Create a [Pull Request](../../pulls)
 
-## 🤝 Contributing
+## Contributing
 
 Pull requests are welcome!
 
-## 📝 License
+## License
 
 This project is public – use the code freely!
 
