@@ -1,17 +1,17 @@
 # Vorbereitete Standard-Vorlagen für Discord-Bots
 
-Willkommen! 👋 Dieses Repository enthält vorbereitete Standard-Codes und Snippets für die Entwicklung von Discord-Bots.
+Willkommen! Dieses Repository enthält vorbereitete Standard-Codes und Snippets für die Entwicklung von Discord-Bots.
 
-## 📖 Übersicht
+## Übersicht
 
 Hier findest du:
-- ✅ Basis-Strukturen für Bots
-- ✅ Beispiel-Commands
-- ✅ Event-Handler
-- ✅ Best Practices
-- ✅ Nützliche Snippets
+-  Basis-Strukturen für Bots
+-  Beispiel-Commands
+-  Event-Handler
+-  Best Practices
+-  Nützliche Snippets
 
-## 🚀 Schnellstart
+## Schnellstart
 
 1. Repository klonen:
    ```bash
@@ -22,7 +22,7 @@ Hier findest du:
 
 3. Fragen? Nutze die [Discussions](../../discussions)
 
-## 📁 Struktur
+## Struktur
 
 ```
 ├── README.md              (English)
@@ -32,21 +32,21 @@ Hier findest du:
 └── docs/                  (Dokumentation)
 ```
 
-## 💡 Nutzung
+## Nutzung
 
 - **Code anschauen** → Durchsuche die Dateien  
 - **Code kopieren** → Für eigene Bots verwenden  
 - **Fragen stellen** → Nutze [Discussions](../../discussions)  
 - **Verbessern** → Erstelle einen [Pull Request](../../pulls)
 
-## 🤝 Mitwirken
+## Mitwirken
 
 Pull Requests sind willkommen!
 
-## 📝 Lizenz
+## Lizenz
 
 Dieses Projekt ist öffentlich – nutze den Code frei!
 
 ---
 
-**Viel Erfolg beim Bot-Programmieren!** 🎉
+**Viel Erfolg beim Bot-Programmieren!** **:)**
