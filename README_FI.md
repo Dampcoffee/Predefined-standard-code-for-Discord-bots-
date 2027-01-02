@@ -1,17 +1,17 @@
 # Suomi — Ennalta määritellyt mallit Discord-boteille
 
-Tervetuloa! 👋 Tämä repositorio sisältää ennalta määritellyt standardikoodit ja koodikatkelmat Discord-botin kehittämiseen.
+Tervetuloa! Tämä repositorio sisältää ennalta määritellyt standardikoodit ja koodikatkelmat Discord-botin kehittämiseen.
 
-## 📖 Yleiskatsaus
+## Yleiskatsaus
 
 Täällä löydät:
-- ✅ Botin perusrakenteet
-- ✅ Komentoesimerkkejä
-- ✅ Tapahtumankäsittelijät
-- ✅ Parhaita käytäntöjä
-- ✅ Hyödyllisiä koodikatkelmia
+-  Botin perusrakenteet
+-  Komentoesimerkkejä
+-  Tapahtumankäsittelijät
+-  Parhaita käytäntöjä
+-  Hyödyllisiä koodikatkelmia
 
-## 🚀 Pika-aloitus
+## Pika-aloitus
 
 1. **Kloonaa repositorio:**
    ```bash
@@ -22,7 +22,7 @@ Täällä löydät:
 
 3. **Kysymyksiä?** Käytä [Discussions](../../discussions)
 
-## 📁 Rakenne
+## Rakenne
 
 ```
 ├── README.md              (English)
@@ -40,24 +40,24 @@ Täällä löydät:
 └── docs/                  (Dokumentaatio)
 ```
 
-## 💡 Kuinka käyttää tätä repositoriota
+## Kuinka käyttää tätä repositoriota
 
 - **Katso koodikatkelmia** → Selaa tiedostoja
 - **Kopioi koodi** → Käytä omissa boteissasi
 - **Kysy kysymyksiä** → Käytä [Discussions](../../discussions)
 - **Paranna** → Luo [Pull Request](../../pulls)
 
-## 🤝 Osallistuminen
+## Osallistuminen
 
 Pull requestit ovat tervetulleita!
 
-## 📝 Lisenssi
+## Lisenssi
 
 Tämä projekti on julkinen – käytä koodia vapaasti!
 
 ---
 
-**Onnea botin ohjelmoinnissa!** 🎉
+**Onnea botin ohjelmoinnissa!** **:)**
 
 ---
 
