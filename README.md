@@ -1,15 +1,15 @@
 # English — Predefined Standard Code for Discord Bots
 
-Welcome! 👋 This repository contains predefined standard code and snippets for Discord bot development.
+Welcome! This repository contains predefined standard code and snippets for Discord bot development.
 
 ## Overview
 
 Here you'll find:
-- ✅ Bot base structures
-- ✅ Command examples
-- ✅ Event handlers
-- ✅ Best practices
-- ✅ Useful snippets
+-  Bot base structures
+-  Command examples
+-  Event handlers
+-  Best practices
+-  Useful snippets
 
 ## Quick Start
 
